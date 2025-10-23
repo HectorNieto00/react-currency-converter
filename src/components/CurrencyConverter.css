@@ -1,0 +1,59 @@
+
+.currency-converter {
+  border: 1px solid #ccc;
+  padding: 25px;
+  border-radius: 5px;
+  min-width: 400px;
+  margin-top: 50px;
+}
+
+.currency-converter p {
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--paragraph);
+}
+
+.div-setAmount {
+  margin-bottom: 15px;
+}
+
+.div-setAmount input, 
+.div-convertedAmount input {
+    width: 70%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.div-setAmount select, 
+.div-convertedAmount select {
+    width: 28%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-left: 2%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.div-convertedAmount {
+  margin-top: 15px;
+}
+
+/* Responsivity */
+
+
+@media (max-width: 768px) {
+    .currency-converter {
+        min-width: 350px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .currency-converter {
+        min-width: 300px;
+    }
+}
