@@ -1,28 +1,50 @@
-:root{
-    --primary-color: #4CAF50;
-    --secondary-color: #f44336;
-    --title: #333333;
-    --paragraph: #555555;
-    --background-color: #f5eded;
+:root {
+  --primary-color: #4f46e5;
+  --secondary-color: #22c55e;
+  --accent-color: #f97316;
+  --background-color: #f5f7fa;
+  --title: #1e293b;
+  --paragraph: #475569;
+  --border-color: #e2e8f0;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  --radius: 1rem;
 }
 
-*{
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
 .app {
-    width: 100%;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 50px;
-    background-color: var(--background-color);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: var(--background-color);
+  padding-top: 60px;
 }
 
 h1 {
-    color: var(--title);
-    margin-bottom: 20px;
+  color: var(--title);
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
 }

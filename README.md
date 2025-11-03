@@ -1,5 +1,7 @@
 # 💱 Currency Converter App (React)
 
+![gif-app](./src/assets/currency-app.gif)
+
 This is a simple currency converter built with React that allows users to input an amount, select the source and target currencies, and get the conversion using a public API.
 It was created as a beginner front-end project to practice API consumption, state management, and React components.
 
@@ -52,7 +54,8 @@ It was created as a beginner front-end project to practice API consumption, stat
 
 ## 👩‍💻 Author
 
-**Hector Nieto**  
+**Héctor Nieto Ruiz**    
+💼 Software Engineer | MSc Big Data and Data Science Technology  
 📍 London, UK  
-💼 Software Engineer | Big Data and Data Science Technology
-🔗 [LinkedIn](https://www.linkedin.com/in/tuusuario) | [GitHub](https://github.com/HectorNieto00)
+🔗 Encuéntrame en:
+[LinkedIn](https://www.linkedin.com/in/hector-nieto-ruiz-753202169/) | [GitHub](https://github.com/HectorNieto00)

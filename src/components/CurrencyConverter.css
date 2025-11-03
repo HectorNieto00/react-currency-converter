@@ -1,59 +1,112 @@
-
 .currency-converter {
-  border: 1px solid #ccc;
-  padding: 25px;
-  border-radius: 5px;
-  min-width: 400px;
-  margin-top: 50px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.currency-converter:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
 }
 
 .currency-converter p {
   font-weight: 500;
-  margin-bottom: 20px;
+  margin-bottom: 1.5rem;
   text-align: center;
   color: var(--paragraph);
+  font-size: 1.05rem;
 }
 
-.div-setAmount {
+.div-setAmount,
+.div-convertedAmount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2%;
   margin-bottom: 15px;
 }
 
-.div-setAmount input, 
+.div-setAmount input,
 .div-convertedAmount input {
-    width: 70%;
-    padding: 8px;
-    margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+  width: 68%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.6rem;
+  background-color: var(--background-color);
+  color: var(--title);
+  font-size: 1rem;
+  transition: all 0.3s ease;
 }
 
-.div-setAmount select, 
+.div-setAmount input:focus,
+.div-convertedAmount input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.div-setAmount select,
 .div-convertedAmount select {
-    width: 28%;
-    padding: 8px;
-    margin-top: 5px;
-    margin-left: 2%;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    cursor: pointer;
+  width: 30%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.6rem;
+  background-color: var(--card-bg);
+  color: var(--title);
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.div-setAmount select:hover,
+.div-convertedAmount select:hover {
+  border-color: var(--primary-color);
 }
 
 .div-convertedAmount {
   margin-top: 15px;
 }
 
-/* Responsivity */
+.currency-converter input[readonly] {
+  background-color: #f1f5f9;
+  color: var(--paragraph);
+}
 
+.currency-converter p[style] {
+  color: var(--accent-color) !important;
+  font-weight: 600;
+}
 
 @media (max-width: 768px) {
-    .currency-converter {
-        min-width: 350px;
-    }
+  .currency-converter {
+    max-width: 350px;
+  }
 
+  .div-setAmount input,
+  .div-convertedAmount input,
+  .div-setAmount select,
+  .div-convertedAmount select {
+    font-size: 0.95rem;
+  }
 }
 
 @media (max-width: 480px) {
-    .currency-converter {
-        min-width: 300px;
-    }
+  .currency-converter {
+    max-width: 300px;
+    padding: 1.5rem;
+  }
+
+  .div-setAmount input,
+  .div-convertedAmount input,
+  .div-setAmount select,
+  .div-convertedAmount select {
+    font-size: 0.9rem;
+  }
 }
